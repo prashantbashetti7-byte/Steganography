@@ -1,0 +1,38 @@
+# ==========================================
+# Image Steganography - Git Ignore
+# ==========================================
+
+# Compiled executable files
+*.o
+*.out
+*.exe
+steganography
+stego
+
+# Generated stego images
+stego.bmp
+
+# Decoded output files
+decoded.*
+recovered.*
+
+# Temporary files
+*.tmp
+temp.*
+
+# Debugging files
+*.log
+core
+core.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
